@@ -1,0 +1,61 @@
+.top7 {
+    max-width: 1500px;
+    margin: auto;
+    width: 100%;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.top7-title {
+    font-family: Sansita Swashed;
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.top7-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.top7-card {
+    width: 330px;
+    cursor: pointer;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.top7-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+.top7-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 14px;
+
+    transition: transform 0.5s ease;
+}
+
+
+.top7-card:hover img {
+    transform: scale(1.08);
+}
+
+.top7-info {
+    margin-top: 12px;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10px;
+    font-size: 22px;
+    font-weight: 600;
+    transition: transform 0.4s ease, color 0.3s ease;
+}
+
+
+.top7-card:hover .top7-info {
+    transform: translateY(-5px);
+    color: #d09b5c;
+}
